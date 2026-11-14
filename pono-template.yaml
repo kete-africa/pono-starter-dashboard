@@ -1,0 +1,10 @@
+id: dashboard
+category: tools
+parent: internal
+name: { fr: Tableau de bord, en: Dashboard }
+description:
+  fr: Tes chiffres en graphiques, lus depuis un tableur ou une base, mis à jour seuls.
+  en: Your figures in charts, read from a spreadsheet or a database, kept up to date.
+stack: [TanStack Start, Netlify]
+skills: [pono-basics, no-secrets, pono-stack, feature-architecture, impeccable, exports, frontend-design, webapp-testing]
+needs: [hosting]
