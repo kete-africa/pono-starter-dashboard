@@ -1,6 +1,6 @@
 import { createFileRoute } from '@tanstack/react-router';
 import { board, money } from '@/content';
-import { loadData, type Row } from '@/server/data';
+import { loadData, type Row } from '@/features/board/server';
 
 export const Route = createFileRoute('/')({
   loader: () => loadData(),
