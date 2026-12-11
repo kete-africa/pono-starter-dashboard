@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import { createRootRoute, HeadContent, Outlet, Scripts } from '@tanstack/react-router';
 import { board } from '@/content';
-import css from '@/design/styles.css?url';
+import css from '@/design/world.css?url';
 
 export const Route = createRootRoute({
   head: () => ({
